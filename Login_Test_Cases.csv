@@ -1,9 +1,11 @@
 Test Scenario,Test Scenario Name,Test Scenario Objective,Pre condition ,Test condition 
-TC_01,login ,To test login functionality ,Login page must be available,Verify that the user can log in with valid email and password.
-,,,User must be available ,Verify that the user cannot log in with an invalid email and valid password.
-,,,User must be available with valid user ID and valid password,Verify that the user cannot log in with a valid email and invalid password.
-,,,Internet must be available ,Verify that the user cannot log in with both invalid email and password.
-,,,,Verify that the user cannot log in with blank email and password.
-,,,,Verify that the login button works correctly.
-,,,,Verify that the user can log in by pressing the Enter key.
-,,,,Verify that the appropriate error message is displayed for invalid credentials.
+TC_01,login ,To test login functionality ,Login page must be available,To verify login functionality with valid username and valid password 
+,,,User must be available ,Verify login functionality with valid username and valid password 
+,,,User must be available with valid user ID and valid password,To verify login functionality with invalid username and valid password 
+,,,Internet must be available ,To verify login functionality with invalid username and valid password 
+,,,,To verify login functionality with blank username and valid password 
+,,,,To verify login functionality with invalid gmail format and valid password 
+,,,,To verify login functionality for login button 
+,,,,To verify the username and password field are properly displayed 
+,,,,To verify login functionality  for login button click multiple time within one second 
+,,,,To verify forget link are display 
