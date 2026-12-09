@@ -1,11 +1,6 @@
-Test Scenario,Test Scenario Name,Test Scenario Objective,Pre condition ,Test condition 
-TC_01,login ,To test login functionality ,Login page must be available,To verify login functionality with valid username and valid password 
-,,,User must be available ,Verify login functionality with valid username and valid password 
-,,,User must be available with valid user ID and valid password,To verify login functionality with invalid username and valid password 
-,,,Internet must be available ,To verify login functionality with invalid username and valid password 
-,,,,To verify login functionality with blank username and valid password 
-,,,,To verify login functionality with invalid gmail format and valid password 
-,,,,To verify login functionality for login button 
-,,,,To verify the username and password field are properly displayed 
-,,,,To verify login functionality  for login button click multiple time within one second 
-,,,,To verify forget link are display 
+Test scenario ID,Test case objective ,Pre condition ,Step ID ,Step description ,Input data ,Expected result ,Actual result ,Status ,Remark
+TC_01,To verify login functionality with valid username and valid password ,Login page must be available,1,Enter the valid username ,Admin,Username must be displayed ,Username name is displayed ,Pass,
+,,User must be available ,2,Enter the valid password ,Admin123,Password must be displayed in encrypted format ,Password is displayed in encrypted format,Pass,
+,,User must be available with valid user ID and valid password,3,Click login button ,,Login button must be clickable ,Login button is clickable,Pass,
+,,Internet must be available ,,,,Login  should be successful,Login is successful,Pass,
+,,,,,,Dashboard page should be showing ,Dashboard is showing ,Pass,
